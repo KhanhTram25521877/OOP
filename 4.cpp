@@ -3,6 +3,18 @@ using namespace std;
 
 void NgayKeTiep(int d, int m, int y)
 {
+    //dieu kien nam
+    if (y < 1900 || y > 2026)
+    {
+        cout << "Nam khong hop le";
+        return;
+    }
+    //dieu kien thang
+    if (m < 1 || m > 12)
+    {
+        cout << "Thang khong hop le";
+        return;
+    }
     int soNgay;
     //xac dinh so ngay trong thang
     if (m == 1 || m == 3 || m == 5 || m == 7 || m == 8 || m == 10 || m == 12) //cac thang co 31 ngay
